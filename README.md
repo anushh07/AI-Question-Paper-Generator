@@ -8,7 +8,7 @@ The generated papers consider marks distribution, difficulty levels, syllabus un
 
 ## Live Demo
 
-[Click here to view the live project](PASTE-YOUR-WEBSITE-URL-HERE)
+[Click here to view the live project](https://ai-question-paper-generator-1zhl.onrender.com)
 
 ## ✨ Features
 
