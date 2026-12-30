@@ -6,6 +6,10 @@ An intelligent web-based application designed to simplify and automate the proce
 
 The generated papers consider marks distribution, difficulty levels, syllabus units, topics, and Bloom's Taxonomy to maintain balanced examination patterns.
 
+## Live Demo
+
+[Click here to view the live project](PASTE-YOUR-WEBSITE-URL-HERE)
+
 ## ✨ Features
 
 - 🔐 Secure faculty login and authentication.
