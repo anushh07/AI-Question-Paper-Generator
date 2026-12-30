@@ -5,3 +5,4 @@ reportlab
 pytest
 httpx
 pyjwt
+psycopg2-binary
