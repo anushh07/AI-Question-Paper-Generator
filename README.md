@@ -110,16 +110,16 @@ The main objective is to reduce the time and manual effort required by faculty m
 ## 🖥️ Application Screenshots
 
 ### 1. Dashboard
-![Dashboard](screenshots/dashboard.webp)
+![Dashboard](project-screenshots/screenshots/dashboard.webp)
 
 ### 2. Question Bank
-![Question Bank](screenshots/question-bank.webp)
+![Question Bank](project-screenshots/screenshots/question-bank.webp)
 
 ### 3. Generate Question Paper
-![Generate Paper](screenshots/generate-paper.webp)
+![Generate Paper](project-screenshots/screenshots/generate-paper.webp)
 
 ### 4. Algorithm Comparison
-![Compare Algorithms](screenshots/compare-algorithms.webp)
+![Compare Algorithms](project-screenshots/screenshots/compare-algorithms.webp)
 
 ## 👩‍💻 Project Contributors
 
